@@ -18,7 +18,7 @@ Un test indépendant avec GLC_FCS30D (2022-2042) donne −5 185 ha de marais dan
 
 ## Fiabilité : à lire avant d'utiliser les cartes
 
-- Précision globale de la carte 2025 : 95,70 % (Kappa 0,95) sur 302 points vérifiés sur le terrain en avril et mai 2026. Leurs coordonnées ont été perdues dans une panne informatique : ce chiffre ne peut pas être recalculé.
+- Précision globale de la carte 2025 : 95,70 % (Kappa 0,95) sur 302 points vérifiés sur le terrain en avril et mai 2026. Leurs coordonnées ne sont pas disponibles : ce chiffre ne peut donc pas être recalculé.
 - La même carte ne concorde qu'à 38,4 % avec un second jeu de 357 points étiquetés.
 - Validation du modèle sur 2025 : figure de mérite de 23,5 % ; accord global de 67,2 %, inférieur à celui d'un modèle nul de persistance (71,7 %).
 - Environ 29 % de la zone change de classe entre deux cartes successives, en partie à cause d'incohérences de classification.
