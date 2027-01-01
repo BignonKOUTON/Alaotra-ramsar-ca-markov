@@ -1,0 +1,12 @@
+﻿Indicateur;Modèle CA-Markov;Modèle nul (persistance)
+accord_global;0.9417;0.9570
+kappa;0.9038;0.9288
+desaccord_quantite;0.0079;0.0032
+desaccord_allocation;0.0504;0.0398
+figure_of_merit;0.1268;0.0000
+succes_ha;14191.2000;0.0000
+erreurs_classe_ha;1620.0000;0.0000
+rates_ha;56284.4700;72095.6700
+fausses_alertes_ha;39830.9400;0.0000
+changement_observe_pct;4.2974;4.2974
+changement_simule_pct;3.3167;0.0000

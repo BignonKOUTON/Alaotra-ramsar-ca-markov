@@ -1,0 +1,12 @@
+﻿Indicator;CA-Markov;Null model (persistence)
+overall_agreement;0.6722;0.7169
+kappa;0.5434;0.6049
+quantity_disagreement;0.0551;0.0555
+allocation_disagreement;0.2727;0.2275
+figure_of_merit;0.2346;0.0000
+hits_ha;168559.3800;0.0000
+wrong_hits_ha;61088.5800;0.0000
+misses_ha;245289.8700;474937.8300
+false_alarms_ha;243639.9000;0.0000
+observed_change_pct;28.3088;28.3088
+simulated_change_pct;28.2104;0.0000
