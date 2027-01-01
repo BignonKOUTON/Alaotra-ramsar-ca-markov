@@ -1,0 +1,36 @@
+﻿GLC_code;GLC_nom;TFE_cl;TFE_nom;Remarque
+10;Rainfed cropland;SC;Savanes et cultures pluviales;"RP si dans la plaine de l'Alaotra (zone < 800 m connectée au lac) ; sinon SC"
+11;Herbaceous cover cropland;SC;Savanes et cultures pluviales;"RP si dans la plaine de l'Alaotra (zone < 800 m connectée au lac) ; sinon SC"
+12;Tree or shrub cover (Orchard) cropland;SC;Savanes et cultures pluviales;"RP si dans la plaine de l'Alaotra (zone < 800 m connectée au lac) ; sinon SC"
+20;Irrigated cropland;RP;Rizières;
+51;Open evergreen broadleaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+52;Closed evergreen broadleaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+61;Open deciduous broadleaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+62;Closed deciduous broadleaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+71;Open evergreen needle-leaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+72;Closed evergreen needle-leaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+81;Open deciduous needle-leaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+82;Closed deciduous needle-leaved forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+91;Open mixed leaf forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+92;Closed mixed leaf forest;FO;Forêt;"MW si dans la plaine de l'Alaotra et altitude < 760 m (marais à végétation haute) ; sinon GF si à moins de 200 m d'un cours d'eau (Water.gpkg) ; sinon FO"
+120;Shrubland;SC;Savanes et cultures pluviales;
+121;Evergreen shrubland;SC;Savanes et cultures pluviales;
+122;Deciduous shrubland;SC;Savanes et cultures pluviales;
+130;Grassland;SC;Savanes et cultures pluviales;
+140;Lichens and mosses;SC;Savanes et cultures pluviales;
+150;Sparse vegetation;SC;Savanes et cultures pluviales;
+152;Sparse shrubland;SC;Savanes et cultures pluviales;
+153;Sparse herbaceous;SC;Savanes et cultures pluviales;
+181;Swamp;MW;Marais et zones humides;
+182;Marsh;MW;Marais et zones humides;
+183;Flooded flat;MW;Marais et zones humides;
+184;Saline;MW;Marais et zones humides;
+185;Mangrove;MW;Marais et zones humides;
+186;Salt marsh;MW;Marais et zones humides;
+187;Tidal flat;MW;Marais et zones humides;
+190;Impervious surfaces;HI;Habitats et infrastructures;
+200;Bare areas;SC;Savanes et cultures pluviales;
+201;Consolidated bare areas;SC;Savanes et cultures pluviales;
+202;Unconsolidated bare areas;SC;Savanes et cultures pluviales;
+210;Water body;OW;Eau libre;
+220;Permanent ice and snow;SC;Savanes et cultures pluviales;
