@@ -1,33 +1,13 @@
-# 01 — Scripts Google Earth Engine
-
-Ce dossier contient les 3 scripts JavaScript exécutés dans l'éditeur de code de [Google Earth Engine](https://code.earthengine.google.com/).
-
-## 📋 Contenu
+# 01 - Scripts Google Earth Engine
 
 | Fichier | Description |
 |---|---|
-| `01_classification_2005.js` | Classification Random Forest de l'occupation du sol pour 2005 (Landsat 5) |
-| `02_classification_2015.js` | Classification Random Forest pour 2015 (Landsat 8) |
-| `03_classification_2025.js` | Classification Random Forest pour 2025 (Landsat 8/9) |
+| `01_classification_RF_2005.js` | Random Forest 2005 (Landsat 5, composite 2004-2006) |
+| `02_classification_RF_2015.js` | Random Forest 2015 (Landsat 8, saison sèche) |
+| `03_classification_RF_2025.js` | Random Forest 2025 (Landsat 8 et 9, saison sèche) |
 
-## 🚀 Comment exécuter ces scripts
+- Zone d'étude : site Ramsar n° 1312 et tampon de 20 km
+- Variables : 6 bandes optiques, NDVI, MNDWI, NDBI, altitude et pente (SRTM 30 m)
+- Random Forest : 250 arbres, 7 classes
 
-1. Créer un compte gratuit sur [Google Earth Engine](https://earthengine.google.com/)
-2. Ouvrir l'[éditeur de code GEE](https://code.earthengine.google.com/)
-3. Copier-coller le contenu d'un script `.js` dans l'éditeur
-4. Cliquer sur **Run** ▶️
-
-## ⚙️ Paramètres méthodologiques
-
-- **Zone d'étude** : buffer de 10 km autour du site Ramsar 1312
-- **Période de filtrage** : saison sèche (mai-octobre)
-- **Masquage nuages** : bande QA_PIXEL
-- **Indices spectraux** : NDVI, MNDWI, NDBI
-- **Variables topographiques** : altitude et pente (SRTM 30m)
-- **Algorithme** : Random Forest — 250 arbres
-- **Classes** : 7 (EL, FO, GF, HI, MZ, RZ, SC)
-
-## 📊 Performances
-
-- Précision globale : **95,70 %**
-- Indice Kappa : **0,95**
+La précision et ses limites sont décrites dans le README principal. Les scripts ne contiennent pas d'étape de validation.
