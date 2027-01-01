@@ -1,25 +1,3 @@
-# 02 — Analyses statistiques R
+# 02 - Script R du mémoire
 
-Ce dossier contient les scripts R utilisés pour les analyses post-classification et la production des figures.
-
-## 📋 Contenu
-
-| Fichier | Description |
-|---|---|
-| `analyses_transition.R` | Calcul des matrices de transition 2005-2015-2025, indices Kappa, statistiques descriptives et graphiques de dynamique paysagère |
-
-## 🚀 Comment exécuter
-
-1. Installer [R](https://www.r-project.org/) et [RStudio](https://posit.co/download/rstudio-desktop/)
-2. Ouvrir le fichier `.R` dans RStudio
-3. Installer les packages nécessaires (indiqués en début de script)
-4. Adapter les chemins vers vos données locales
-5. Exécuter ligne par ligne (Ctrl+Enter)
-
-## 📦 Packages R utilisés
-
-Les packages nécessaires sont chargés en début de script. Principaux packages :
-- `raster` / `terra` — manipulation de données raster
-- `sf` — vecteurs géospatiaux
-- `dplyr` — manipulation de données
-- `ggplot2` — visualisation
+`CA_Markov.R` a été écrit pour le mémoire de Master. Il n'est pas utilisé pour l'article : voir `03_ca_markov`.
